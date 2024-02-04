@@ -1,0 +1,7 @@
+DomainRepository is in-memory repository implementation that is tightly coupled to the `Not.TM.Domain` structure. It is implemented like this in order to reduce dev time and ease maintainability by storing the domain entities directly in-memory. To do so effectively it cuts a few corners:
+
+## Redundantly invokes domain entities
+Per DDD domain entities should **always** be invoked before storage, so invoking them in storage is redundant. However it is necessary in some situations such as when a given entity has children - because the domain internals aren't visible in Storage (as they should) we are left with the only option to invoke the parent's child manipulation methods (Add, Remove, etc) again to persist them in the database
+
+## PreserveChildrenDuringUpdate
+This method is enforced by `DomainRepository` in order to make sure that children aren't lost during parent's Update method. Per `Not.TM.Application` standards a parent does not persist children manipulation using it's `IRepository.Update` method, but rather `IParentRepository<TChild>`'s `Add`/`Delete`/`Update`. As long as we comply (`Not.TM` is the law) when we Update a parent we can copy all of it's children currently stored and attach them `Add` them to the updated parent before we replace the in-memory object
