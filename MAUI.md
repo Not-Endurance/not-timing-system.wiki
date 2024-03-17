@@ -1,0 +1,16 @@
+## Pair to Mac
+### Disconnects right after successful connection
+I think this happens when:
+- you attempt to connect to the same mac from 2 different PCs
+- you somehow mess up the dotnet configuration on the MAC (not sure what exactly messes it up)
+
+#### Solution:
+1. run [reset-pair-to-mac.bat](https://github.com/Not-Endurance/not-timing-system/blob/dev/main/scripts/reset-pair-to-mac.bat) on the PC
+2. run [uninstall-dotnet-mac.sh](https://github.com/Not-Endurance/not-timing-system/blob/dev/main/scripts/uninstall-dotnet-mac.sh) on the MAC
+3. Restart the MAC
+4. Restart VisualStudio on the PC
+5. Pair to Mac
+
+This essentially resets the pairing process completely on both sides and should establish successful conneciton.
+
+
