@@ -16,6 +16,7 @@ Solution: install [Developer Relations Intermediate Certificate (something like 
 Check:
  - If the developer apple ID is logged in on the mac
  - If the distribution certificate (see csproj) is loaded and trusted in macOS keychain
+ - If dotnet publish is correct - I had a case where I had Release stored as variable `build` and then reference that variable with typo: `buid`. This caused. Fixing that resolved the "No valid iOS code signing keys found in keychain error" for some reason..
 
 ### Disconnects right after successful connection
 I think this happens when:
