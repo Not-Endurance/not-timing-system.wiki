@@ -1,4 +1,17 @@
-## Pair to Mac
+# Apple
+
+## Apple account configuration in VS
+1. Name: Alexander Chobanov
+2. Issuer ID: Apple developer ID (Alexander Chobanov)
+3. Key ID: Team Key
+4. Private key path: [appstore-connect-private-key](https://github.com/Not-Endurance/secrets/blob/main/Apple)
+Find information here: 
+![image](https://github.com/user-attachments/assets/db7444d3-a360-41bd-9614-eaa4d875a212)
+
+## Publish troubleshooting
+### Distribution certificate is untrusted by the macOS
+Solution: install [Developer Relations Intermediate Certificate (something like AppleWWDRCAG3.cer)](https://github.com/Not-Endurance/secrets/tree/main/Apple) on macOS keychain
+
 ### Disconnects right after successful connection
 I think this happens when:
 - you attempt to connect to the same mac from 2 different PCs
@@ -12,14 +25,4 @@ I think this happens when:
 5. Pair to Mac
 
 This essentially resets the pairing process completely on both sides and should establish successful conneciton.
-
-## Apple account configuration in VS
-1. Name: Alexander Chobanov
-2. Issuer ID: Apple developer ID (Alexander Chobanov)
-3. Key ID: Team Key
-4. Private key path: [appstore-connect-private-key](https://github.com/Not-Endurance/secrets/blob/main/Apple)
-Find information here: 
-![image](https://github.com/user-attachments/assets/db7444d3-a360-41bd-9614-eaa4d875a212)
-
-
 
