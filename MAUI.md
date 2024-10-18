@@ -12,6 +12,11 @@ Find information here:
 ### Distribution certificate is untrusted by the macOS
 Solution: install [Developer Relations Intermediate Certificate (something like AppleWWDRCAG3.cer)](https://github.com/Not-Endurance/secrets/tree/main/Apple) on macOS keychain
 
+## No valid iOS code signing keys found in keychain error
+Check:
+ - If the developer apple ID is logged in on the mac
+ - If the distribution certificate (see csproj) is loaded and trusted in macOS keychain
+
 ### Disconnects right after successful connection
 I think this happens when:
 - you attempt to connect to the same mac from 2 different PCs
