@@ -1,3 +1,18 @@
+# Android
+
+## Publish troubleshooting
+
+### Terminal is using outdated Java SDK
+Publish script fails with:
+> C:\Program Files\dotnet\packs\Microsoft.Android.Sdk.Windows\34.0.154\tools\Xamarin.Android.Common.targets(2447,2): error MSB6006: "java.exe" exited with code 2. [D:\source\NTS
+\endurance-management-system\src\Witness\EMS.Witness\EMS.Witness.csproj::TargetFramework=net8.0-android]
+
+#### Solution
+1. Download compatible Microsoft [OpenJDK version](https://learn.microsoft.com/en-us/java/openjdk/download)
+1. Install (by default it installs in `C:/Program Files/Microsoft/jdk-<version>`)
+1. Create/Update `JAVA_HOME` system variable with the installation path
+1. Restart the terminal and run the publish script again
+
 # Apple
 
 ## Apple account configuration in VS
