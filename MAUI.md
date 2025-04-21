@@ -8,7 +8,7 @@ Publish script fails with:
 \endurance-management-system\src\Witness\EMS.Witness\EMS.Witness.csproj::TargetFramework=net8.0-android]
 
 #### Solution
-**Once done you may need to keep removing the JDK path before every build**
+*NOTE: Once done you may need to keep removing the JDK path before every build*
 1. Download compatible Microsoft [OpenJDK version](https://learn.microsoft.com/en-us/java/openjdk/download)
 1. Install (by default it installs in `C:/Program Files/Microsoft/jdk-<version>`)
 1. Remove old jdk versions from System PATH env (I think dotnet process automatically adds them if not existing)
