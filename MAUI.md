@@ -10,7 +10,7 @@ Publish script fails with:
 #### Solution
 1. Download compatible Microsoft [OpenJDK version](https://learn.microsoft.com/en-us/java/openjdk/download)
 1. Install (by default it installs in `C:/Program Files/Microsoft/jdk-<version>`)
-1. Create/Update `JAVA_HOME` system variable with the installation path
+1. Remove old jdk versions from System PATH env (I think dotnet process automatically adds them if not existing)
 1. Restart the terminal and run the publish script again
 
 # Apple
