@@ -40,12 +40,17 @@ Check:
  - Check certificate name match (name in keychain should match name in csproj <CodesignKey> **exactly**)
  - Check terminal logs for warning stating that it cannot connect to the mac (does not fail the publish, but does not build an APK)
 
-### Disconnects right after successful connection
+## No iOS signing identities match the specified provisioning profile 
+ - Install the profisioning profile on macOS: download the `.mobileprovision` file (Profile section, Apple developer)
+ - Check that the profisioning profile matches the installed certificate. Can also recreate the profile if not sure
+ - Check that the profile name matches <CodesignProvision> in csproj
+
+## Disconnects right after successful connection
 I think this happens when:
 - you attempt to connect to the same mac from 2 different PCs
 - you somehow mess up the dotnet configuration on the MAC (not sure what exactly messes it up)
 
-#### Solution:
+### Solution:
 1. run [reset-pair-to-mac.bat](https://github.com/Not-Endurance/not-timing-system/blob/dev/main/scripts/reset-pair-to-mac.bat) on the PC
 2. run [uninstall-dotnet-mac.sh](https://github.com/Not-Endurance/not-timing-system/blob/dev/main/scripts/uninstall-dotnet-mac.sh) on the MAC
 3. Restart the MAC
