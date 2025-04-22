@@ -33,6 +33,12 @@ Check:
  - If the developer apple ID is logged in on the mac
  - If the distribution certificate (see csproj) is loaded and trusted in macOS keychain
  - If dotnet publish is correct - I had a case where I had Release stored as variable `build` and then reference that variable with typo: `buid`. This caused. Fixing that resolved the "No valid iOS code signing keys found in keychain error" for some reason..
+ - If the certificate is trusted on the macOS: keychain > certificate > right-click > get info > expand Trust > select "Always Trust" (macincloud creds are sufficient)
+ - If the certificate is valid signing option: macOS terminal > security find-identity -v -p codesigning 
+   Should return the expected certificate
+ - Unlock keychain: macOS terminal > security unlock-keychain ~/Library/Keychains/login.keychain-db
+ - Check certificate name match (name in keychain should match name in csproj <CodesignKey> **exactly**)
+ - Check terminal logs for warning stating that it cannot connect to the mac (does not fail the publish, but does not build an APK)
 
 ### Disconnects right after successful connection
 I think this happens when:
