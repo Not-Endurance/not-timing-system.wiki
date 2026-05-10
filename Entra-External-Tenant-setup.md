@@ -18,3 +18,7 @@ NTS
     - TenantId - the external tenant Id
     - ClientId - the client application ClientId
     - ResourceClientId - the MessageBug applicaiton ClientId
+
+4. Enable User flow
+    - Create a signup-and-signin User flow in external tennant
+    - Link application - User > Applications > Add
