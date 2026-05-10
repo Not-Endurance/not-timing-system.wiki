@@ -12,7 +12,9 @@ NTS
     - Add `nts-client-scope` API permission for `NTS.Server.MessageBus`
     - Grant permissions (table headers)
 3. Configure NClientAuthenticationSettings:
-    - Instance - the external tenant OpenID host. _Important: looks like `https://ntsexternal.ciamlogin.com` and not like `https://ntsexternal.onmicrosoft.com`_
+    - Instance - the external tenant OpenID host. 
+
+      _Important: looks like `https://ntsexternal.ciamlogin.com` and not like `https://ntsexternal.onmicrosoft.com`_
     - TenantId - the external tenant Id
     - ClientId - the client application ClientId
     - ResourceClientId - the MessageBug applicaiton ClientId
