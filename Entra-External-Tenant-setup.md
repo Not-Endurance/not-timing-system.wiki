@@ -35,7 +35,8 @@ NTS
       - Source - Select attribute
   - custom attributes - Add new claim:
       - Name - <your name>
-      - Source - "Directory schema extension"
-      - Select "b2c-extension-app
+      - Source - `Directory schema extension`
+      - Select `b2c-extension-app`
+      - Select the custom attribute - you should see the attributes we previously created
 
 
