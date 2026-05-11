@@ -12,7 +12,7 @@ NTS
     - Add `nts-client-scope` API permission for `NTS.Server.MessageBus`
     - Grant permissions (table headers)
 3. Configure NClientAuthenticationSettings:
-    - Instance - the external tenant OpenID host. *Important*: looks like `https://ntsexternal.ciamlogin.com` and not like `https://ntsexternal.onmicrosoft.com`
+    - Instance - the external tenant OpenID host. **Important**: looks like `https://ntsexternal.ciamlogin.com` and not like `https://ntsexternal.onmicrosoft.com`
     - TenantId - the external tenant Id
     - ClientId - the client application ClientId
     - ResourceClientId - the MessageBug applicaiton ClientId
@@ -36,5 +36,12 @@ NTS
       - Source - `Directory schema extension`
       - Select `b2c-extension-app`
       - Select the custom attribute - you should see the attributes we previously created
+
+7. Update the app manifest
+    - App registrations -> select app -> Manifest - set the following values:
+```json
+"acceptMappedClaims": true,
+"isFallbackPublicClient": true
+```
 
 
