@@ -38,10 +38,8 @@ NTS
       - Select the custom attribute - you should see the attributes we previously created
 
 7. Update the app manifest
-    - App registrations -> select app -> Manifest - set the following values:
-```json
-"acceptMappedClaims": true,
-"isFallbackPublicClient": true
-```
+    App registrations -> select app -> Manifest - find the following values and set to `true`
+    - `acceptMappedClaims` (located under `api` last time)
+    - `isFallbackPublicClient` (root)
 
 
